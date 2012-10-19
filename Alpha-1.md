@@ -3,15 +3,15 @@
 ## Geometry editing
 
 * Ways (with building/line modes):
-** Create
-** Extend
-** Alter node geometry (move constituent nodes, delete nodes)
-** Delete
-** Invert direction
+  * Create
+  * Extend
+  * Alter node geometry (move constituent nodes, delete nodes)
+  * Delete
+  * Invert direction
 * POIs:
-** Create
-** Move
-** Delete
+  * Create
+  * Move
+  * Delete
 
 ## Tagging
 
