@@ -20,5 +20,10 @@
 * Undo
 * Save
 
+## API integration
+
+* OAuth needs?
+* CORS needs?
+
 ## Docs/walkthroughs
 
