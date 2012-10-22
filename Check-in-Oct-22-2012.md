@@ -29,6 +29,8 @@
 
 ## Priorities / Backlog
 
+- We're good with next actions list for now. [Alpha 1 backlog will need some refining at some point](https://github.com/systemed/iD/wiki/Alpha-1)
+
 ## Other
 
 - We'll focus on modern browsers, old browsers fall back to Potlatch 2
@@ -41,3 +43,7 @@
 - finish the coordinate-refactor branch (@tmcw)
 - work on getting no-dojo actions done & tested (@tmcw)
 - research translation options (@lxbarth)
+
+## Next meeting
+
+Oct 29 2012, 5PM UTC, #osm-dev on irc.oftc.net
