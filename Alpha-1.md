@@ -13,11 +13,13 @@
   * Move
   * Delete
 
+## Tagging
+
+* Freely tag any node or way
+
 ## Design
 
 * Solidify design in a first iteration. Design work will have to interact closely with geometry editing.
-
-## Tagging
 
 ## General functionality
 
