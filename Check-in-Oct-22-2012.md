@@ -1,4 +1,3 @@
-
 # iD dev team check in Oct 22 2012
 
 *Present*
@@ -9,6 +8,8 @@
 - apmon
 - ris
 - alexbarth
+
+[IRC log](https://github.com/systemed/iD/wiki/Check-in-Oct-22-2012-IRC-log)
 
 ## Testing / proofing
 
