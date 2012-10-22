@@ -1,4 +1,6 @@
-# Aims for Alpha 1 release
+*Aims for Alpha 1 release*
+
+Needs more detail, but here are roughly the goals:
 
 ## Geometry editing
 
