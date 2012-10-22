@@ -34,5 +34,5 @@
 
 ## Docs/walkthroughs
 
-* How can development, code level documentation and user level doc go hand in hand?
+* 1 pager intro "here's the new iD, here's how to get started on it"
 
