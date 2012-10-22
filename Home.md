@@ -4,7 +4,7 @@
 
 We strive to meet every week on Monday 12PM UTC on #osm-dev.
 
-*Next meeting
+*Next meeting*
 
 - Oct 29 2012, 12PM UTC, #osm-dev on irc.oftc.net
 
