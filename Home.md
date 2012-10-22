@@ -2,7 +2,7 @@
 
 ## Meetings
 
-We strive to meet every week on Monday 5PM UTC on #osm-dev.
+We strive to meet every week on Monday 12PM UTC on #osm-dev.
 
 *Next meeting*
 
