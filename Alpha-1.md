@@ -8,7 +8,8 @@
   * Alter node geometry (move constituent nodes, delete nodes)
   * Delete
   * Invert direction
-* POIs:
+  * Split and combine?
+* Nodes:
   * Create
   * Move
   * Delete
