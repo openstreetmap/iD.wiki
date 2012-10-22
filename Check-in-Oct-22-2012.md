@@ -1,6 +1,6 @@
 # iD dev team check in Oct 22 2012
 
-*Present*
+*Oct 22 2012 5PM UTC on #osm-dev, present:*
 
 - RichardF
 - jfire
