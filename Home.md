@@ -8,8 +8,9 @@ We strive to meet every week on Monday 12PM UTC on #osm-dev.
 
 *Next meeting*
 
-- Oct 29 2012, 5PM UTC, #osm-dev on irc.oftc.net
+- Nov 5 2012, 5PM UTC, #osm-dev on irc.oftc.net (we're all going to be winter time by then, so this is 12PM EST, 5PM GMT, 6PM CET)
 
 *Past meetings*
 
+- [Oct 29 2012](https://github.com/systemed/iD/wiki/Check-in-Oct-29-2012)
 - [Oct 22 2012](https://github.com/systemed/iD/wiki/Check-in-Oct-22-2012)
