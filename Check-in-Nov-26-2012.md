@@ -3,3 +3,4 @@
 - We need testers (testing across the board)
 - Comprehensive design phase for Alpha 1 is optional, but not necessary.
 - The tag inspector will need design work though. Talking to @samanpwbb about this.
+- Next check-in: Monday, Dec 3, 5PM UTC.
