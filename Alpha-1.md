@@ -18,7 +18,7 @@ Needs more detail, but here are roughly the goals:
 
 ## Tagging
 
-* Freely tag any node or way
+* <strike>Freely tag any node or way</strike>
 
 ## Design
 
@@ -26,7 +26,7 @@ Needs more detail, but here are roughly the goals:
 
 ## General functionality
 
-* Undo
+* <strike>Undo</strike>
 * Save
 
 ## API integration
