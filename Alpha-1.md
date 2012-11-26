@@ -12,8 +12,8 @@ Needs more detail, but here are roughly the goals:
   * Invert direction
   * Split and combine?
 * Nodes:
-  * Create
-  * Move
+  * <strike>Create</strike>
+  * <strike>Move</strike>
   * Delete
 
 ## Tagging
@@ -37,4 +37,3 @@ Needs more detail, but here are roughly the goals:
 ## Docs/walkthroughs
 
 * 1 pager intro "here's the new iD, here's how to get started on it"
-
