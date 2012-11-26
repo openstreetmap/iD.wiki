@@ -4,7 +4,7 @@
 
 ## Looking to join?
 
-[Here are good tasks for getting started]()
+[Here are good tasks for getting started](https://github.com/systemed/iD/issues?labels=get-started&page=1&state=open)
 
 ## Meetings
 
