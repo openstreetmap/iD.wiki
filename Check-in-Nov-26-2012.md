@@ -3,6 +3,8 @@ Present:
 - @tmcw
 - @lxbarth
 
+(@RichardF, @jfire, @tmcw caught up earlier)
+
 Notes:
 
 - @tmcw is in the process of building up final Alpha 1 backlog by [existing Alpha 1 backlog](https://github.com/systemed/iD/wiki/Alpha-1)
