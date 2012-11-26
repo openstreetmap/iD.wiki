@@ -2,6 +2,10 @@
 
 [[UI overview]]
 
+## Looking to join?
+
+[Here are good tasks for getting started]()
+
 ## Meetings
 
 We strive to meet every week on Monday 12PM UTC on #osm-dev.
