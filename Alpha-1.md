@@ -31,8 +31,8 @@ Needs more detail, but here are roughly the goals:
 
 ## API integration
 
-* OAuth needs?
-* CORS needs?
+* <strike>OAuth needs?</strike> [done](https://github.com/systemed/iD/issues/60)
+* CORS needs: cors needs to be implemented on osm.org.
 
 ## Docs/walkthroughs
 
