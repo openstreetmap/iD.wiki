@@ -1,3 +1,10 @@
+Present:
+
+- @tmcw
+- @lxbarth
+
+Notes:
+
 - @tmcw is in the process of building up final Alpha 1 backlog by [existing Alpha 1 backlog](https://github.com/systemed/iD/wiki/Alpha-1)
 - There is a [getting-started tag](https://github.com/systemed/iD/issues?labels=get-started&page=1&state=open) now for folks who want to get started on iD development.
 - We need testers (testing across the board)
