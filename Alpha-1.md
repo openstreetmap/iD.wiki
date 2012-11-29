@@ -5,16 +5,16 @@ Needs more detail, but here are roughly the goals:
 ## Geometry editing
 
 * Ways (with building/line modes):
-  * Create
+  * <strike>Create</strike>
   * Extend
-  * Alter node geometry (move constituent nodes, delete nodes)
-  * Delete
-  * Invert direction
+  * <strike>Alter node geometry (move constituent nodes, delete nodes)</strike>
+  * <strike>Delete</strike>
+  * <strike>Invert direction</strike>
   * Split and combine?
 * Nodes:
   * <strike>Create</strike>
   * <strike>Move</strike>
-  * Delete
+  * <strike>Delete</strike>
 
 ## Tagging
 
@@ -27,7 +27,7 @@ Needs more detail, but here are roughly the goals:
 ## General functionality
 
 * <strike>Undo</strike>
-* Save
+* <strike>Save</strike>
 
 ## API integration
 
