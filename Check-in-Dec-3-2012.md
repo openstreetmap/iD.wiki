@@ -18,4 +18,4 @@
   - get set up with iD
   - pull together a design backlog
   - start gathering goals and audience notes more formally (there is material for that in RichardF's Portland presentation, in README.md and NOTES.md)
-- We'll do daily 15 minute voice scrums this week on iD at 10.30 AM EST / 3.30PM UTC, please open an issue here on the tracker for @lxbarth if you'd like to join and we can wire you in over skype, Google hangout or similar.
+- We'll do daily 15 minute voice scrums this week on iD at 10.30 AM EST / 3.30PM UTC, [please open an issue for @lxbarth](https://github.com/systemed/iD/issues/new) if you'd like to join and we can wire you in over skype, Google hangout or similar.
