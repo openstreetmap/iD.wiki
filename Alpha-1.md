@@ -1,22 +1,25 @@
-[For related issues, see Alpha 1 mile stone](https://github.com/systemed/iD/issues?milestone=1&state=open)
+## Background:
 
+- [alpha0 blog post of Dec 22](http://mapbox.com/osmdev/2012/12/22/alpha0/)
+- [transcript of Jan 10 meeting](http://bl.ocks.org/d/4503558/)
+ 
 # Alpha 1
 
-*We're essentially now focussing on tightening up what we have + write up a roundup blog post for Thu 20 + a call for testing.*
+The goal for alpha1 is to have a version of iD which we are confident on providing on the official `openstreetmap.org` API server rather than the `api06.dev.openstreetmap.org` server on which alpha0 has been running. In order to do this, we need to wipe out specific large bugs / issues.
 
-*Launch Dec 20 (Thu)*
+- [Multipolygon rendering](https://github.com/systemed/iD/issues/352) (john)
+- [Relations](https://github.com/systemed/iD/issues/276) (john)
+- [Error with extending a way](https://github.com/systemed/iD/issues/356) (tom)
+- [Opera issue with map panning](https://github.com/systemed/iD/issues/357) (tom)
+- [Splitting ways on nodes](https://github.com/systemed/iD/issues/154) (tom)
+
+See also the [alpha1 milestone](https://github.com/systemed/iD/issues?milestone=1&state=open).
 
 - Blog post (where TBD) round up of last couple of months, end with a call for testing, great screenshots in here, share vision for next year
-- iD pointing at test server
 
-## Priority 1 tasks
+We have large queue of [design issues](https://github.com/systemed/iD/issues?labels=design&milestone=&page=1&state=open) but none are blockers. The biggest design task for alpha1 is [creating a website for iD](https://github.com/systemed/iD/issues/355), and at this point [samanpwbb](https://github.com/samanpwbb) is handling all detailed design work.
 
-- Finalize first design iteration
-- Critical bug fixing (via testing, testing, testing)
-- Tooltips
-- Touch up overlay styles
-
-## Not
+## Alpha 2
 
 - No relations editing
 - No presets UI
