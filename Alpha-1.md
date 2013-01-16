@@ -10,8 +10,11 @@ The goal for alpha1 is to have a version of iD which we are confident on providi
 - [Multipolygon rendering](https://github.com/systemed/iD/issues/352) (john)
 - [Relations](https://github.com/systemed/iD/issues/276) (john)
 - <strike>[Error with extending a way](https://github.com/systemed/iD/issues/356) (tom)</strike>
-- [Opera issue with map panning](https://github.com/systemed/iD/issues/357) (tom)
 - [Splitting ways on nodes](https://github.com/systemed/iD/issues/154) (tom)
+
+### Pushing
+
+- [Opera issue with map panning](https://github.com/systemed/iD/issues/357) (tom)
 
 See also the [alpha1 milestone](https://github.com/systemed/iD/issues?milestone=1&state=open).
 
