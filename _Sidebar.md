@@ -6,9 +6,9 @@ iD
 - [[Tutorials]]
 
 ### Help
-- [Slack](https://d3js.slack.com)
-- [Google Group](https://groups.google.com/group/d3-js)
-- [Gitter](https://gitter.im/d3/d3)
+- [Slack](https://osmus-slack.herokuapp.com/)
+- [IRC](http://wiki.openstreetmap.org/wiki/IRC)
+- [Dev mailing list](http://wiki.openstreetmap.org/wiki/Mailing_lists)
 
 ### [[Tutorials]]
 * [[Address formats]]
