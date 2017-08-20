@@ -21,7 +21,7 @@ iD has quite a few different address formats, but we don't have all of them. If 
 
 Let's say I want to add `State` onto the UK address, I would do this by:
 1. Looking in the [address.json](https://github.com/openstreetmap/iD/blob/master/data/presets/fields/address.json) file, this shows us the complete list of values that `address-formats` will accept.
-2. Locate the country I want to add it to, they are identified using theiur [Nominatim country code](https://wiki.openstreetmap.org/wiki/Nominatim/Country_Codes)
+2. Locate the country I want to add it to, they are identified using their [Nominatim country code](https://wiki.openstreetmap.org/wiki/Nominatim/Country_Codes)
 3. If it already exists, simply find and modify the country
 
 Before             |  After
@@ -38,3 +38,13 @@ Before             |  After
 :-------------------------:|:-------------------------:
 ![](https://i.glideservers.com/u/jam68d16dc7-04dd-404e-a2fc-27795d457204.png)  |  ![](https://i.glideservers.com/u/jam2768a1e2-6f25-4123-8448-e0206cddf235.png)
 
+You can see how the `state` field is now at the top.
+
+## Creating a new country field
+
+This is similar to changing an existing one. Follow all the same steps as before, but instead of changing some code that is already present, we will add some.
+
+1. Copy an existing preset for the correct structure, but updating things like the countryCode ([from Nominatim](https://wiki.openstreetmap.org/wiki/Nominatim/Country_Codes))
+2. Change the format field - Each address type needs countryCode and format.
+
+#### Example
