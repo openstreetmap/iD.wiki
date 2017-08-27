@@ -4,4 +4,4 @@
 [![Greenkeeper badge](https://badges.greenkeeper.io/openstreetmap/iD.svg)](https://greenkeeper.io/)
 
 ### This wiki is under development and being worked on in small bits.
-Please report any issues on the [issues tracker](https://github.com/openstreetmap/iD/issues)
+Please report any issues on the [issues tracker](https://github.com/openstreetmap/iD/issues), and cc @JamesKingdom
