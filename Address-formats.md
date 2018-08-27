@@ -39,12 +39,3 @@ Before             |  After
 ![](https://i.glideservers.com/u/jam68d16dc7-04dd-404e-a2fc-27795d457204.png)  |  ![](https://i.glideservers.com/u/jam2768a1e2-6f25-4123-8448-e0206cddf235.png)
 
 You can see how the `state` field is now at the top.
-
-## Creating a new country field
-
-This is similar to changing an existing one. Follow all the same steps as before, but instead of changing some code that is already present, we will add some.
-
-1. Copy an existing preset for the correct structure, but updating things like the countryCode ([from Nominatim](https://wiki.openstreetmap.org/wiki/Nominatim/Country_Codes))
-2. Change the format field - Each address type needs countryCode and format.
-
-#### Example
