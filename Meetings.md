@@ -1,4 +1,37 @@
-We host a public video meeting with iD updates and discussion every week on Wednesdays at [1pm New York time](https://www.google.com/search?q=1pm+new+york) on [BigBlueButton](https://osmvideo.cloud68.co/user/qui-d2p-x7v). Content is geared toward iD developers and mappers, though everyone is welcome to attend. Attendees are subject to iD's [code of conduct](https://github.com/openstreetmap/iD/blob/develop/CODE_OF_CONDUCT.md). Agenda items are posted here prior to each meeting.
+We host a public video meeting with iD updates and discussion every week on Wednesdays at [1pm New York time](https://www.google.com/search?q=1pm+new+york) on [BigBlueButton](https://osmvideo.cloud68.co/user/qui-d2p-x7v). Content is geared toward iD developers and mappers, though everyone is welcome to attend. Attendees are subject to iD's [code of conduct](https://github.com/openstreetmap/iD/blob/develop/CODE_OF_CONDUCT.md).
+
+Planned agenda items are posted here prior to each meeting. They may not always reflect exactly what was discussed.
+
+#### October 7, 2020
+
+- [Pulse](https://github.com/openstreetmap/iD/pulse), prior 7 days:
+  - 8 merged PRs, 4 open
+  - 22 closed issues, 6 new
+- [Hacktoberfest](https://hacktoberfest.digitalocean.com/)
+  - iD is supporting contributors but not promoting issues
+  - name-suggestion-index has an [initiative](https://github.com/osmlab/name-suggestion-index/issues/4231) to link OSM transit agencies to Wikidata
+- Working toward 2.19.0
+  - Planned for sometime this month
+  - Milestone: https://github.com/openstreetmap/iD/milestone/24?closed=1
+  - Recent/upcoming code changes:
+    - [Codespell GitHub action integration](https://github.com/openstreetmap/iD/pull/7752)
+    - [Dropped The Noun Project icons](https://github.com/openstreetmap/iD/issues/8030)
+    - [Add Operations section to help pane](https://github.com/openstreetmap/iD/pull/7829)
+    - [Support translation of plural forms](https://github.com/openstreetmap/iD/pull/7991)
+    - [URL parameter to start iD with a specific photo shown](https://github.com/openstreetmap/iD/issues/6398)
+    - [Filtering photos by date and username](https://github.com/openstreetmap/iD/pull/7847)
+    - [Show distance in the measurement panel](https://github.com/openstreetmap/iD/issues/7952)
+    - Browser zoom
+      - [Change of conflicting shortcuts](https://github.com/openstreetmap/iD/issues/7976)
+      - [Text-only zoom support](https://github.com/openstreetmap/iD/issues/7965)
+    - [Keyboard UI navigation](https://github.com/openstreetmap/iD/issues/8004)
+    - [Scaling the selection with the keyboard](https://github.com/openstreetmap/iD/pull/8012)
+    - [Update to D3 v6](https://github.com/openstreetmap/iD/pull/8056)
+    - [Considering what to put in `imagery_used` changeset tag](https://github.com/openstreetmap/iD/issues/7842)
+    - [Considering removing or hiding hashtags field](https://github.com/openstreetmap/iD/issues/8037)
+- Other developer updates?
+- Open comment/discussion
+- Meeting time conflict with biweekly OSM Operations meeting
 
 #### September 30, 2020
 
