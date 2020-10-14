@@ -2,6 +2,31 @@ We host a public video meeting with iD updates and discussion every week on Wedn
 
 Planned agenda items are posted here prior to each meeting. They may not always reflect exactly what was discussed.
 
+#### October 14, 2020
+
+- [Pulse](https://github.com/openstreetmap/iD/pulse), prior 7 days:
+  - 11 merged PRs, 3 open
+  - 11 closed issues, 5 new
+- Working toward 2.19.0
+  - Planned for sometime this month
+  - Milestone: https://github.com/openstreetmap/iD/milestone/24?closed=1
+  - Completed:
+    - [Update to D3 v6](https://github.com/openstreetmap/iD/pull/8056)
+      - [Switched to babel](https://github.com/openstreetmap/iD/issues/8065) and core-js for legacy support
+    - [Distribute `step_count` value when splitting steps](https://github.com/openstreetmap/iD/issues/8069)
+    - [Add stepper increment to numeric fields](https://github.com/openstreetmap/iD/issues/7867)
+  - Remaining:
+    - [Filtering photos by date and username](https://github.com/openstreetmap/iD/pull/7847)
+    - Maybe: [Firefox browser zoom trackpad bug](https://github.com/openstreetmap/iD/issues/8035) 
+- Future releases
+  - PR: [Duplicate address validator](https://github.com/openstreetmap/iD/pull/7740)
+  - PR: [Background imagery navigation shortcuts](https://github.com/openstreetmap/iD/pull/8058)
+  - Performance
+  - Imagery source?
+- Quincy to speak at [Connect 2020](https://www.openstreetmap.us/connect2020/): "What's new with iD"
+- Other developer updates?
+- Open comment/discussion
+
 #### October 7, 2020
 
 - [Pulse](https://github.com/openstreetmap/iD/pulse), prior 7 days:
