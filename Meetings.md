@@ -2,6 +2,42 @@ We host a public video meeting with iD updates and discussion every week on Wedn
 
 Planned agenda items are posted here prior to each meeting. They may not always reflect exactly what was discussed.
 
+#### October 21, 2020
+
+- [Pulse](https://github.com/openstreetmap/iD/pulse), prior 7 days:
+  - 7 merged PRs, 1 open
+  - 15 closed issues, 11 new
+- 2.19.0 release imminent
+  - Milestone: https://github.com/openstreetmap/iD/milestone/24?closed=1
+  - Changelog: https://github.com/openstreetmap/iD/blob/develop/CHANGELOG.md#2190
+  - Completed:
+    - [Filtering photos by date and username](https://github.com/openstreetmap/iD/pull/7847) (plus URL parameters)
+    - [Multiselection relation editor](https://github.com/openstreetmap/iD/issues/7753)
+    - [Don't flag deprecated tags where upgrades would overwrite data](https://github.com/openstreetmap/iD/issues/7843)
+  - Remaining:
+    - [Problems with reloading iD within Tasking Manager 4](https://github.com/openstreetmap/iD/issues/8090)
+- News from sister projects
+  - [country-coder 4.0.0 release](https://github.com/ideditor/country-coder/releases/tag/v4.0.0)
+    - New granularity
+    - New endpoints
+- Looking ahead
+  - Open PRs:
+    - [Duplicate address validator](https://github.com/openstreetmap/iD/pull/7740)
+    - [Background imagery navigation shortcuts](https://github.com/openstreetmap/iD/pull/8058)
+    - [Unit dropdowns for maxheight field](https://github.com/openstreetmap/iD/pull/8075)
+    - [URL parameter for toggling OSM notes layer](https://github.com/openstreetmap/iD/pull/8042)
+    - [OSM authentication improvements](https://github.com/openstreetmap/iD/pull/7850)
+    - [Initial support for ReactJS](https://github.com/openstreetmap/iD/pull/7861)
+  - [Improve slow map performance](https://github.com/openstreetmap/iD/issues/8091)
+  - [Move presets to their own repository](https://github.com/openstreetmap/iD/issues/7702)
+    - Where to divide the functionality
+    - Also move other schema data? 
+  - [Switch to JOSM imagery index?](https://github.com/openstreetmap/iD/issues/8086)
+  - Quarterly planning meeting
+- Quincy to speak at [Connect 2020](https://www.openstreetmap.us/connect2020/), Oct. 30 at 4:30pm EDT
+- Other developer updates?
+- Open comment/discussion
+
 #### October 14, 2020
 
 - [Pulse](https://github.com/openstreetmap/iD/pulse), prior 7 days:
