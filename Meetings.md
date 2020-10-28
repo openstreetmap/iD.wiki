@@ -2,6 +2,36 @@ We host a public video meeting with iD updates and discussion every week on Wedn
 
 Planned agenda items are posted here prior to each meeting. They may not always reflect exactly what was discussed.
 
+#### October 28, 2020
+
+- [Pulse](https://github.com/openstreetmap/iD/pulse), prior 7 days:
+  - 3 merged PRs, 5 open
+  - 9 closed issues, 8 new
+- 2.19.0 released!
+  - Milestone: https://github.com/openstreetmap/iD/milestone/24?closed=1
+  - Changelog: https://github.com/openstreetmap/iD/blob/develop/CHANGELOG.md#2190
+  - Twitter thread: https://twitter.com/quincylvania/status/1321481149173141504
+  - Blog post planned
+  - [Tasking Manager issue](https://github.com/openstreetmap/iD/issues/8090) probably doesn't need changes on iD's side
+  - Patches
+    - 2.19.1
+      - [Fixed bug with invalid tags from Allowed Access and Bike Lanes fields](https://github.com/openstreetmap/iD/issues/8126)
+      - Fix badge icon alignment and opening sidebar after drawing
+    - 2.19.2
+      - [Fixed walkthrough bug](https://github.com/openstreetmap/iD/pull/8128)
+- Looking ahead
+  - See October 21 meeting agenda…
+  - Additionally:
+    - Square building tool
+    - [Save screen](https://github.com/openstreetmap/iD/issues/8116)
+    - [Grouped fields](https://github.com/openstreetmap/iD/issues/8104)
+    - "Recent" photo filter
+- [Connect 2020](https://www.openstreetmap.us/connect2020/)
+  - [Register for free!](https://osmus.civicrm.org/civicrm/event/info?id=6&reset=1)
+  - Quincy to speak at Oct. 30 at 4:30pm EDT
+- Other developer updates?
+- Open comment/discussion
+
 #### October 21, 2020
 
 - [Pulse](https://github.com/openstreetmap/iD/pulse), prior 7 days:
