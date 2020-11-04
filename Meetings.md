@@ -2,6 +2,30 @@ We host a public video meeting with iD updates and discussion every week on Wedn
 
 Planned agenda items are posted here prior to each meeting. They may not always reflect exactly what was discussed.
 
+#### November 4, 2020
+
+- [Pulse](https://github.com/openstreetmap/iD/pulse), prior 7 days:
+  - 5 merged PRs, 4 open
+  - 13 closed issues, 16 new
+- 2.19 patches
+  - [2.19.3](https://github.com/openstreetmap/iD/blob/develop/CHANGELOG.md#2193)
+    - [Apply photo date and username filters to Mapillary detections as well](https://github.com/openstreetmap/iD/issues/8133)
+    - A few keyboard navigation improvements
+    - Work around incorrect D3 v6 centroid calculation
+    - [Fix updating of wikidata tag when setting Wikipedia field](https://github.com/openstreetmap/iD/issues/8132)
+    - Other bug fixes
+  - [2.19.4](https://github.com/openstreetmap/iD/blob/develop/CHANGELOG.md#2194)
+    - Fix missing keyboard shortcuts info
+    - Fix feature deselection from list
+- In-progress
+  - [Move presets to their own repository](https://github.com/openstreetmap/iD/issues/7702)
+- Quarterly planning meeting
+  - November 11?
+- [Connect 2020](https://www.openstreetmap.us/connect2020/)
+  - iD talk not yet posted
+- Other developer updates?
+- Open comment/discussion
+
 #### October 28, 2020
 
 - [Pulse](https://github.com/openstreetmap/iD/pulse), prior 7 days:
