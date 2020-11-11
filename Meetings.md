@@ -2,6 +2,34 @@ We host a public video meeting with iD updates and discussion every week on Wedn
 
 Planned agenda items are posted here prior to each meeting. They may not always reflect exactly what was discussed.
 
+#### November 11, 2020
+
+- [Pulse](https://github.com/openstreetmap/iD/pulse), prior 7 days:
+  - 1 merged PRs, 0 open
+  - 16 closed issues, 9 new
+- [2.19.5](https://github.com/openstreetmap/iD/blob/develop/CHANGELOG.md#2195) patch
+  - [Launching iD with large features selected](https://github.com/openstreetmap/iD/issues/8122)
+  - [Multilingual Name field improvements including new languages](https://github.com/openstreetmap/iD/issues/8165)
+  - [Units for volumetric Capacity field](https://github.com/openstreetmap/iD/issues/8078) 
+  - [semiCombo field bug fix](https://github.com/openstreetmap/iD/issues/8155)
+  - [Tag editing + point dragging bug fix](https://github.com/openstreetmap/iD/issues/7606)
+- Next release (2.20.0?)
+  - Milestone: https://github.com/openstreetmap/iD/milestone/30?closed=1
+  - [Move presets to their own repository](https://github.com/openstreetmap/iD/issues/7702)
+    - [iD Tagging Schema](https://github.com/openstreetmap/id-tagging-schema)
+    - [schema-builder](https://github.com/ideditor/schema-builder)
+    - Successfully replicates existing functionality but could be leveraged further
+      - Ship translations with data
+      - Potentially unbundle the preset data from iD 
+  - [Download parent relations when downloading a single feature (e.g. when launching iD with something selected)](https://github.com/openstreetmap/iD/issues/6731)
+  - [Switch to JSON for `user` and `users` calls to the OSM API](https://github.com/openstreetmap/iD/issues/8188)
+- Quarterly planning meeting
+  - Needs planning and coordination
+- [Connect 2020](https://www.openstreetmap.us/connect2020/)
+  - [Some talks posted](https://www.youtube.com/playlist?list=PLqjPa29lMiE3DOy-Knk9k-_FV0brbKK1u)
+- Other developer updates?
+- Open comment/discussion
+
 #### November 4, 2020
 
 - [Pulse](https://github.com/openstreetmap/iD/pulse), prior 7 days:
