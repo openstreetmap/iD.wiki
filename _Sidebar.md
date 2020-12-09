@@ -13,6 +13,4 @@ iD
 
 ### [[Tutorials]]
 * [[Address formats]]
-* [[Fields]]
-* [[Presets]]
 
