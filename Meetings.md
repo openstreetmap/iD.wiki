@@ -1,6 +1,38 @@
 We host a public video meeting with iD updates and discussion every week on Wednesdays at [1pm New York time](https://www.google.com/search?q=1pm+new+york) on [BigBlueButton](https://osmvideo.cloud68.co/user/qui-d2p-x7v). Content is geared toward iD developers and mappers, though everyone is welcome to attend. Attendees are subject to iD's [code of conduct](https://github.com/openstreetmap/iD/blob/develop/CODE_OF_CONDUCT.md).
 
-Planned agenda items are posted here prior to each meeting. They may not always reflect exactly what was discussed.
+Planned agenda items are generally posted here prior to each meeting. They may not always reflect exactly what was discussed.
+
+#### December 9, 2020
+
+- [Pulse](https://github.com/openstreetmap/iD/pulse), prior 7 days:
+  - 2 merged PRs, 1 open
+  - 15 closed issues, 3 new
+- 2.20.0
+  - Milestone: https://github.com/openstreetmap/iD/milestone/30?closed=1
+  - Closed:
+    - [Move presets to their own repository](https://github.com/openstreetmap/iD/issues/7702)
+      - [iD Tagging Schema](https://github.com/openstreetmap/id-tagging-schema)
+      - [schema-builder](https://github.com/ideditor/schema-builder)
+    - [Unbundled preset data](https://github.com/openstreetmap/iD/pull/8229)
+    - [Give preset categories a folder icon](https://github.com/openstreetmap/iD/issues/6085)
+    - [Color-coded preset category icons](https://github.com/openstreetmap/iD/issues/6986)
+    - [Localized name field usability improvements](https://github.com/openstreetmap/iD/issues/8164)
+    - [Add more mismatched geometry validation warnings](https://github.com/openstreetmap/iD/issues/8231)
+    - [Allow the Move operation on single nodes](https://github.com/openstreetmap/iD/issues/8225)
+    - [Support panning the map with click-and-drag during Move and Rotate operations](https://github.com/openstreetmap/iD/issues/8187)
+    - [Add tooltip to "I would like someone to review my edits"](https://github.com/openstreetmap/iD/issues/7227)
+  - Pending/planned:
+    - [Update name-suggestion-index](https://github.com/openstreetmap/iD/issues/8237)
+    - [Translatable combo field values](https://github.com/openstreetmap/iD/pull/8238)
+    - [Add preset aliases for richer search experience](https://github.com/openstreetmap/iD/issues/6139)
+    - [Max Height field with local units](https://github.com/openstreetmap/iD/pull/8075)
+    - More…
+- Other developer updates?
+- Open comment/discussion
+
+#### December 2, 2020
+
+- Open forum
 
 #### November 25, 2020
 
