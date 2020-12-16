@@ -2,6 +2,11 @@ We host a public video meeting with iD updates and discussion every week on Wedn
 
 Planned agenda items are generally posted here prior to each meeting. They may not always reflect exactly what was discussed.
 
+
+#### December 16, 2020
+
+- Open forum
+
 #### December 9, 2020
 
 - [Pulse](https://github.com/openstreetmap/iD/pulse), prior 7 days:
