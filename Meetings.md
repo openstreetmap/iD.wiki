@@ -2,6 +2,26 @@ We host a public video meeting with iD updates and discussion every week on Wedn
 
 Planned agenda items are generally posted here prior to each meeting. They may not always reflect exactly what was discussed.
 
+#### January 6, 2021
+
+- [Pulse](https://github.com/openstreetmap/iD/pulse), prior 7 days:
+  - 4 merged PRs, 1 open
+  - 7 closed issues, 3 new
+- Recent PRs
+  - [Keyboard shortcut to select parent ways of selected node](https://github.com/openstreetmap/iD/pull/8264)
+  - [Label route relations with from/via/to information](https://github.com/openstreetmap/iD/pull/8276)
+  - [Migrate from Travis CI to GitHub Actions](https://github.com/openstreetmap/iD/pull/8258)
+- country-coder
+  - [Query features and identifiers by bounding box](https://github.com/ideditor/country-coder/issues/32)
+- temaki
+  - [New medical six-pointed star icons](https://github.com/ideditor/temaki/issues/62)
+- 2.20.0
+  - Milestone: https://github.com/openstreetmap/iD/milestone/30?closed=1
+  - Closed:
+    - [Account for more attributes in the "missing descriptive tags" validation](https://github.com/openstreetmap/iD/issues/8273)
+- Other developer updates?
+- Open comment/discussion
+
 #### December 30, 2020
 
 - Holidays, no meeting
