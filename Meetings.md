@@ -2,6 +2,10 @@ We host a public video meeting with iD updates and discussion every week on Wedn
 
 Planned agenda items are generally posted here prior to each meeting. They may not always reflect exactly what was discussed.
 
+#### January 27, 2021
+
+- No meeting
+
 #### January 20, 2021
 
 - No meeting (US Inauguration Day)
