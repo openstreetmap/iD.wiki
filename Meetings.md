@@ -1,14 +1,8 @@
+⚠️ _Weekly meetings suspended until further notice._
+
 We host a public video meeting with iD updates and discussion every week on Wednesdays at [1pm New York time](https://www.google.com/search?q=1pm+new+york) on [BigBlueButton](https://osmvideo.cloud68.co/user/qui-d2p-x7v). Content is geared toward iD developers and mappers, though everyone is welcome to attend. Attendees are subject to iD's [code of conduct](https://github.com/openstreetmap/iD/blob/develop/CODE_OF_CONDUCT.md).
 
 Planned agenda items are generally posted here prior to each meeting. They may not always reflect exactly what was discussed.
-
-#### March 31, 2021
-
-- No meeting
-
-#### March 24, 2021
-
-- No meeting
 
 #### March 17, 2021
 
