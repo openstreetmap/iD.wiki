@@ -13,4 +13,5 @@ iD
 
 ### [[Tutorials]]
 * [[Address formats]]
+* [[How to use iD's localizer module]]
 
