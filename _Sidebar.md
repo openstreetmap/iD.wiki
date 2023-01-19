@@ -12,6 +12,5 @@ iD
 - [[Meetings]]
 
 ### [[Tutorials]]
-* [[Address formats]]
 * [[How to use iD's localizer module]]
 
