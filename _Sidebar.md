@@ -3,7 +3,6 @@ iD
 
 - [[Home]]
 - [API](https://github.com/openstreetmap/iD/blob/master/API.md)
-- [[Tutorials]]
 
 ### Help
 - [Slack](https://osmus-slack.herokuapp.com/)
