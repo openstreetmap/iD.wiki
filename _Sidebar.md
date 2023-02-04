@@ -11,6 +11,6 @@ iD
 - [Dev mailing list](http://wiki.openstreetmap.org/wiki/Mailing_lists)
 - [[Meetings]]
 
-### [[Tutorials]]
+### Tutorials
 * [[How to use iD's localizer module]]
 
