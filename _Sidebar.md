@@ -8,7 +8,7 @@ iD
 - [Slack](https://osmus-slack.herokuapp.com/)
 - [IRC](http://wiki.openstreetmap.org/wiki/IRC)
 - [Dev mailing list](http://wiki.openstreetmap.org/wiki/Mailing_lists)
-- [[Meetings]]
+- [Meetings](https://wiki.openstreetmap.org/wiki/ID/Community_Chats)
 
 ### Tutorials
 * [[How to use iD's localizer module]]
