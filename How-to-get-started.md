@@ -1,0 +1,51 @@
+## Background
+
+iD has been the default editor on OpenStreetMap.org for over 10 years now. Because of its age, the source code has a few quirks which makes it slightly unusual to get into. Especially compared to current days' javascript [SPA](https://en.wikipedia.org/wiki/Single-page_application) frameworks, some of the design patterns used in iD are a bit more low level as the user interface parts of iD are implemented using [D3](https://d3js.org/) as a core library.
+
+## Helpful Resources
+
+* D3's [getting started](https://d3js.org/getting-started) guide.
+* [`ARCHITECTURE.md`](https://github.com/openstreetmap/iD/blob/develop/ARCHITECTURE.md) gives an detailed explanation of the data model abstractions used in iD
+* The old Mapbox _dev_ blog (available [on archive.org](https://web.archive.org/web/20161202041709/https://www.mapbox.com/osmdev/)) has many interesting articles about the development of the iD editor in its early days.
+* The [`CONTRIBUTING.md`](https://github.com/openstreetmap/iD/blob/develop/CONTRIBUTING.md#contributing-code) document contains information about coding conventions, etc.
+
+## Data Model and Concepts
+
+The [`ARCHITECTURE.md`](https://github.com/openstreetmap/iD/blob/develop/ARCHITECTURE.md) describes iD's data model, patterns and core concepts in much more detail, but here's a few things to keep in mind to get started:
+
+* The used data model is based tightly on top of OSM's [data types](https://wiki.openstreetmap.org/wiki/Elements) (i.e. _nodes_, _ways_ and _relations_).
+* A collection of OSM data entities is called a [_graph_](https://en.wikipedia.org/wiki/Graph_(discrete_mathematics))
+* In order to provide the mapper with the ability to undo/redo changes, iD maintains a _history_ of graphs, where for each state before and after an edit action a separate (immutable) graph exists. The graphs in different stages of the edit history share the same wrapper objects to the underlying OSM data entities, except for the ones which have been changed by the respective map edit _action_:
+  ![diagram representing the stack of graphs resulting from map edit actions, representing the mapper's edit history](https://farm9.staticflickr.com/8087/8508309757_ccf5b6f09b_o.png)
+* The difference of the graphs at the start and the end of the edit session is used to [upload a diff](https://wiki.openstreetmap.org/wiki/API_v0.6#Diff_upload:_POST_/api/0.6/changeset/#id/upload) to the OSM API in a changeset:
+  ![](https://i.imgur.com/718YcPG.png)
+* _Actions_ are implemented to take a graph as input and produce an altered graph as output
+* User interface code is divided into different stages called _modes_, _operations_ and _behaviours_ and result in an _action_.
+
+## File Structure
+
+The directories in the repository should be mostly self-explanatory, but here is a short list of where you can find the most important stuff:
+
+* `modules` contains all of iD's javascript code, from `ui` user interface code, to the `core` data models, wrappers for `osm` data entities, code to handle tagging `presets`, interfaces to handle external `services` (like the OSM API, taginfo, etc.), code for data `validations`, and so on.
+* unit tests for these are found in the `tests` directory
+* `data` contains auxiliary data sets used in iD: some of these are generated automatically (e.g. `languages.json` or currently also the `imagery.json`), others like the set of translatable strings in `core.yaml` are meant to be edited directly 
+* `svg` contains icons
+
+## Build and Test Instructions
+
+Here's a minimal set of instructions for how to set up your system to work on iD
+
+1. If you haven't already, install [Node.js](https://nodejs.org/en), as well as [git](https://git-scm.com/). Now you should be able to execute the following commands in the console:
+2. `git clone` to checkout the code
+3. `npm clean-install` to install dependencies (`npm install` also works, but is slower as it also checks for available updates for the to be installed dependencies)
+4. `npm run all` to generate static assets (translation strings, icons, etc.)
+5. `npm start` to start up a development instance locally, will be available on [`http://127.0.0.1:8080`](http://127.0.0.1:8080)
+
+The development server refreshes itself automatically whenever you change something in the code (except for static assets like translation strings, icons, etc.). However, this does not yet support hot code reloading, so you need to refresh the page in the browser in order to get the respective changes also live there.
+
+A few more useful commands are:
+
+* `npm test` runs test suite: please execute these at least before submitting a pull request
+* `npm lint` checks the code for for code formatting mistakes
+* `npm run build` generates a production build, whose results (static html, js, css and assets) are written to the `dist` directory
+
