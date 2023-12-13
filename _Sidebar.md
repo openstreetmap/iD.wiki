@@ -11,5 +11,6 @@ iD
 - [Meetings](https://wiki.openstreetmap.org/wiki/ID/Community_Chats)
 
 ### Tutorials
+* [[How to get started]] with developing on iD
 * [[How to use iD's localizer module]]
 
