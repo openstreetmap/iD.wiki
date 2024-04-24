@@ -47,5 +47,5 @@ A few more useful commands are:
 
 * `npm test` runs test suite: please execute these at least before submitting a pull request
 * `npm lint` checks the code for for code formatting mistakes
-* `npm run build` generates a production build, whose results (static html, js, css and assets) are written to the `dist` directory
+* `npm run build` generates a production build, whose results (static html, js, css and assets) are written to the `dist` directory. This directory is self-contained; you can copy it into the public directory of your webserver to deploy iD.
 
