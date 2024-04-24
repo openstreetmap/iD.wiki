@@ -35,13 +35,37 @@ The directories in the repository should be mostly self-explanatory, but here is
 
 Here's a minimal set of instructions for how to set up your system to work on iD
 
-1. If you haven't already, install [Node.js](https://nodejs.org/en), as well as [git](https://git-scm.com/). Now you should be able to execute the following commands in the console:
-2. `git clone` to checkout the code
-3. `npm clean-install` to install dependencies (`npm install` also works, but is slower as it also checks for available updates for the to be installed dependencies)
-4. `npm run all` to generate static assets (translation strings, icons, etc.)
-5. `npm start` to start up a development instance locally, will be available on [`http://127.0.0.1:8080`](http://127.0.0.1:8080)
+### Installation
+
+If you haven't already, install [Node.js](https://nodejs.org/en), as well as [git](https://git-scm.com/). Now you should be able to execute the following commands in the console:
+
+#### Cloning the repository
+
+The repository is reasonably large, and it's unlikely that you need the full history. If you are happy to wait for it all to download, run:
+
+```
+git clone https://github.com/openstreetmap/iD.git
+```
+
+To clone only the most recent version, instead use a 'shallow clone':
+
+```
+git clone --depth=1 https://github.com/openstreetmap/iD.git
+```
+
+If you want to add in the full history later on, perhaps to run `git blame` or `git log`, run `git fetch --depth=1000000`
+
+#### Building iD
+
+1. `cd` into the project folder
+2. `npm clean-install` to install dependencies (`npm install` also works, but is slower as it also checks for available updates for the to be installed dependencies)
+3. `npm run all` to generate static assets (translation strings, icons, etc.)
+4. `npm start` to start up a development instance locally
+5. open [`http://127.0.0.1:8080`](http://127.0.0.1:8080) in a web browser
 
 The development server refreshes itself automatically whenever you change something in the code (except for static assets like translation strings, icons, etc.). However, this does not yet support hot code reloading, so you need to refresh the page in the browser in order to get the respective changes also live there.
+
+#### Other Commands
 
 A few more useful commands are:
 
