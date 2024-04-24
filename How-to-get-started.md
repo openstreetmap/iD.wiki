@@ -37,13 +37,15 @@ Here's a minimal set of instructions for how to set up your system to work on iD
 
 ### Installation
 
+#### Prerequisites
+
 If you haven't already, install [Node.js](https://nodejs.org/en) version 18 or newer, and [install](https://www.atlassian.com/git/tutorials/install-git/) [git](https://git-scm.com/). Now you should be able to follow the instructions below.
 
 * Note for Windows users: Edit `$HOME\.gitconfig`: Add these lines to avoid checking in files with CRLF newlines<pre>
       [core]
           autocrlf = input</pre>
 
-#### Cloning the repository
+#### Cloning the Repository
 
 The repository is reasonably large, and it's unlikely that you need the full history. If you are happy to wait for it all to download, run:
 
@@ -59,7 +61,7 @@ git clone --depth=1 https://github.com/openstreetmap/iD.git
 
 If you want to add in the full history later on, perhaps to run `git blame` or `git log`, run `git fetch --depth=1000000`
 
-#### Building iD
+### Building iD
 
 1. `cd` into the project folder
 2. `npm clean-install` to install dependencies (`npm install` also works, but is slower as it also checks for available updates for the to be installed dependencies)
@@ -69,7 +71,7 @@ If you want to add in the full history later on, perhaps to run `git blame` or `
 
 The development server refreshes itself automatically whenever you change something in the code (except for static assets like translation strings, icons, etc.). However, this does not yet support hot code reloading, so you need to refresh the page in the browser in order to get the respective changes also live there.
 
-#### Other Commands
+### Other Commands
 
 A few more useful commands are:
 
