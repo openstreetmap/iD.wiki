@@ -41,9 +41,9 @@ selection
 
 For regular text content, the following method is to be preferred:
 
-#### Use `t.append(stringId)` for adding text with locale info
+#### Use `t.addOrUpdate(stringId)` for adding text with locale info
 
-The method `t.append` adds text to the user interface as an HTML element with locale information. This [meta information](https://developer.mozilla.org/en-US/docs/Web/HTML/Global_attributes/lang) is important for accessibility reasons, as it is used by assistive technologies such as screen readers.
+The method `t.addOrUpdate` adds text to the user interface as an HTML element with locale information. This [meta information](https://developer.mozilla.org/en-US/docs/Web/HTML/Global_attributes/lang) is important for accessibility reasons, as it is used by assistive technologies such as screen readers.
 
 Here's how this method is typically used:
 
@@ -51,9 +51,9 @@ Here's how this method is typically used:
 selection
     .append('a')
     .attr('href', '…')
-    .call(t.append('info_panels.history.changeset_link'));
+    .call(t.addOrUpdate('info_panels.history.changeset_link'));
 ```
 
 #### ~~Don't use `t.html(stringId)` anymore!~~
 
-Previously, instead of `t.append`, there existed a version called `t.html` which performed a similar task, but is now deprecated for security issues. Currently, this method is still used in a few places in the code, but will be replaced with `t.append` over time.
+Previously, instead of `t.addOrUpdate`, there existed a version called `t.html` which performed a similar task, but is now deprecated for security issues. Currently, this method is still used in a few places in the code, but will be replaced with `t.addOrUpdate` over time.
