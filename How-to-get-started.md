@@ -37,7 +37,7 @@ Here's a minimal set of instructions for how to set up your system to work on iD
 
 ### Installation
 
-If you haven't already, install [Node.js](https://nodejs.org/en) version 18 or newer, as well as [git](https://git-scm.com/). Now you should be able to follow the instructions below.
+If you haven't already, install [Node.js](https://nodejs.org/en) version 18 or newer, and [install](https://www.atlassian.com/git/tutorials/install-git/) [git](https://git-scm.com/). Now you should be able to follow the instructions below.
 
 * Note for Windows users: Edit `$HOME\.gitconfig`: Add these lines to avoid checking in files with CRLF newlines<pre>
       [core]
