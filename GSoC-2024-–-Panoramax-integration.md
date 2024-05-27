@@ -5,27 +5,27 @@ Live images can provide a lot of information that can be hard to determine, such
 
 # Milestones
 
-Important and mandatory Milestones.
+Important and mandatory Milestones
 
-1. Design how to add Panoramax in iD, understand how the image retrieval works and how to best implement it.
+1. Design how to add Panoramax in iD, understand how image retrieval works and how best to implement it.
    
 2. Write the new Panoramax layer in iD.
-   - Code base layer functionality
-   - View Panoramax regular photos
-   - View Panoramax 360 degrees photos 
+   - Codify the functionality of the basic layer
+   - Viewing normal Panoramax photos
+   - Displaying 360-degree Panoramax photos. 
 
-3. Add Features to the layer.
-   - Be able to change the view according to username or date (like Google Maps does if it has multiple images of one place)
+3. Add functionality to the layer.
+   - Be able to change the view by user name or date (like Google Maps does if it has multiple images of a place).
 
-4. Build integration for other UI elements.
-   - pasting photos id into OSM tag.
-   - Modify the user interface so that it is easier to enable every street level imagery layer that is accessible in a certain area ("enable all" button for the street level layers, for example)
+4. Integration with other UI elements.
+   - Paste the id of the photos into the OSM tag.
+   - Modify the UI to make it easier to enable all accessible street-level image layers in a given area (e.g., “enable all” button for street-level layers).
 
-In every step: write documentation, write tests, fix bugs and check if all is correctly implemented.
+At each stage: write documentation, write tests, fix bugs, and check that everything is implemented correctly.
 
-## Extended Milestones
-If all of above task are completed before the scheduled time we can consider some other feature such as:
+## Extended milestones.
+If all the above activities are completed before the scheduled time, we can consider other features, such as:
 - Adding new images directly from iD to Panoramax servers.
-- Indicate in the UI whether or not a specific service has images available in the specified viewport (for example, by placing a "photo count" number adjacent to the layer name).
+- Indicate in the user interface whether or not a specific service has images available in the specified viewport (e.g., by entering a “photo count” number next to the layer name).
 
 See also [osm wiki](https://wiki.openstreetmap.org/wiki/Google_Summer_of_Code/2024).
