@@ -1,0 +1,1 @@
+See also [osm wiki](https://wiki.openstreetmap.org/wiki/Google_Summer_of_Code/2024).
