@@ -5,7 +5,8 @@ iD
 - [API](https://github.com/openstreetmap/iD/blob/master/API.md)
 
 ### Help
-- [Slack](https://osmus-slack.herokuapp.com/)
+- [Discord](https://discord.gg/openstreetmap)
+- [Slack](https://osmus.slack.com/)
 - [IRC](http://wiki.openstreetmap.org/wiki/IRC)
 - [Dev mailing list](http://wiki.openstreetmap.org/wiki/Mailing_lists)
 - [Meetings](https://wiki.openstreetmap.org/wiki/ID/Community_Chats)
