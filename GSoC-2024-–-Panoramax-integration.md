@@ -29,3 +29,31 @@ If all the above activities are completed before the scheduled time, we can cons
 - Indicate in the user interface whether or not a specific service has images available in the specified viewport (e.g., by entering a “photo count” number next to the layer name).
 
 See also [osm wiki](https://wiki.openstreetmap.org/wiki/Google_Summer_of_Code/2024).
+
+# Implemented Features
+You can activate the Panoramax Layer from the Street View List.
+
+![](https://i.ibb.co/Jc41Xsq/first-Image.png)
+
+With a high zoom level (15 or higher) photo bubbles (both 360 degrees and flat) are loaded and you can click them to show the photo and load the frame.
+
+You can move within a 360 photo and the bubble header will follow the frame header; you can also move between images in the same sequence with arrows, keeping the same header and FOV between photos for a better experience.
+
+The frame footer contains:
+- A toggle to switch between standard definition and high definition photos.
+- The date the photo was uploaded.
+- A report button.
+- Photo credits.
+
+![](https://i.ibb.co/Sxdrf9y/short-Zoom.png)
+
+If you zoom out, the layer will load sequences, so you can always see where photos are available.
+
+![](https://i.ibb.co/mNN99sk/longZoom.png)
+
+You can also filter sequences and pictures:
+- By type (360/plane)
+- By username
+- By date (this will be updated in the future with a more intuitive slider)
+
+![](https://i.ibb.co/jVMN85w/filters.png)
