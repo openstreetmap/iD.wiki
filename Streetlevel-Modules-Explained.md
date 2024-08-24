@@ -1,13 +1,12 @@
-# Streetlevel Modules explanation
-This page is intended to explain how the various streetlevel services and layers are implemented.
+This page is intended to explain how the various street-level services and layers are implemented.
 
 The current Streetlevel services implemented are:
-- Streetside, 
-- Mapillary, 
-- Kartaview, 
-- Mapilio, 
-- Vegbilder, 
-- Panoramax.
+- Streetside
+- Mapillary
+- Kartaview
+- Mapilio
+- Vegbilder (regional, only in Norway)
+- Panoramax
 
 ## Module Overview
 All streetlevels are located within the `modules` folder, which contains:
