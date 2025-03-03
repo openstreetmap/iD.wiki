@@ -16,9 +16,9 @@ The [`ARCHITECTURE.md`](https://github.com/openstreetmap/iD/blob/develop/ARCHITE
 * The used data model is based tightly on top of OSM's [data types](https://wiki.openstreetmap.org/wiki/Elements) (i.e. _nodes_, _ways_ and _relations_).
 * A collection of OSM data entities is called a [_graph_](https://en.wikipedia.org/wiki/Graph_(discrete_mathematics))
 * In order to provide the mapper with the ability to undo/redo changes, iD maintains a _history_ of graphs, where for each state before and after an edit action a separate (immutable) graph exists. The graphs in different stages of the edit history share the same wrapper objects to the underlying OSM data entities, except for the ones which have been changed by the respective map edit _action_:
-  ![diagram representing the stack of graphs resulting from map edit actions, representing the mapper's edit history](https://farm9.staticflickr.com/8087/8508309757_ccf5b6f09b_o.png)
+  ![diagram representing the stack of graphs resulting from map edit actions, representing the mapper's edit history](https://github.com/openstreetmap/iD/raw/develop/docs/img/graph-history.png)
 * The difference of the graphs at the start and the end of the edit session is used to [upload a diff](https://wiki.openstreetmap.org/wiki/API_v0.6#Diff_upload:_POST_/api/0.6/changeset/#id/upload) to the OSM API in a changeset:
-  ![](https://i.imgur.com/718YcPG.png)
+  ![](https://github.com/openstreetmap/iD/raw/develop/docs/img/graph-difference.png)
 * _Actions_ are implemented to take a graph as input and produce an altered graph as output
 * User interface code is divided into different stages called _modes_, _operations_ and _behaviours_ and result in an _action_.
 
