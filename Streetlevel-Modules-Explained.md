@@ -1,6 +1,6 @@
-This page is intended to explain how the various street-level services and layers are implemented.
+This page is intended to explain how the various street level services and layers are implemented.
 
-The current Streetlevel services implemented are:
+The current street level providers implemented are:
 - Streetside
 - Mapillary
 - Kartaview
@@ -9,15 +9,15 @@ The current Streetlevel services implemented are:
 - Panoramax
 
 ## Module Overview
-All streetlevels are located within the `modules` folder, which contains:
+All street level modules are located within the `modules` folder, which contains:
 - the `services` folder, which contains the **"backend ”** modules for that service;
 - the `svg` folder that contains the **"frontend ”** counterpart; 
  
-this is not a strict distinction; some typical frontend functions are performed by the service module.  
+This is not a strict distinction; some typical frontend functions are performed by the service module.  
 Both ends have an `index.js` module to **keep track** of each implemented layer.  
 The svg folder also contains `layers.js` that handles **shared functions** between layers.
 
-The streetlevel section on the right panel is managed by two modules:
+The street level section on the right panel is managed by two modules:
 - `renderer/photos.js` for the backend.
 - `ui/sections/photo_overlays.js` for the frontend.
 
@@ -30,7 +30,7 @@ The current services that implements these are:
 - Panoramax
 - Vegbilder
 
-You can find the CSS for streetlevel images in `css/60_photos.css`.
+You can find the CSS for street level layers in `css/60_photos.css`.
 
 Test are located into the `test` folder, there just follow the same path as above to find the corresponding test class. (e.g. `test\services\panoramax.js` to test `modules\services\panoramax.js`).
 
