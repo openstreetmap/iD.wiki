@@ -71,11 +71,17 @@ If you want to add in the full history later on, perhaps to run `git blame` or `
 
 The development server refreshes itself automatically whenever you change something in the code (except for static assets like translation strings, icons, etc.). However, this does not yet support hot code reloading, so you need to refresh the page in the browser in order to get the respective changes also live there.
 
+### Running Tests
+
+* `npm test` executes the test suite constantl, automatically re-running tests whenever code is modified
+* `npm run test:once` runs the test suite once
+
+Please run the test suite at least once before submitting a pull request. :)
+
 ### Other Commands
 
 A few more useful commands are:
 
-* `npm test` runs test suite: please execute these at least before submitting a pull request
 * `npm run lint` checks the code for for code formatting mistakes
 * `npm run build` generates a production build, whose results (static html, js, css and assets) are written to the `dist` directory. This directory is self-contained; you can copy it into the public directory of your webserver to deploy iD.
 * Detailed instructions about building a packaged version of iD see [`RELEASING.md`](https://github.com/openstreetmap/iD/blob/develop/RELEASING.md).
