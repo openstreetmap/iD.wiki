@@ -73,7 +73,7 @@ The development server refreshes itself automatically whenever you change someth
 
 ### Running Tests
 
-* `npm test` executes the test suite constantl, automatically re-running tests whenever code is modified
+* `npm test` executes the test suite constantly, automatically re-running tests whenever code is modified
 * `npm run test:once` runs the test suite once
 
 Please run the test suite at least once before submitting a pull request. :)
