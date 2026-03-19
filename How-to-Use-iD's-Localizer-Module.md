@@ -52,7 +52,7 @@ selection
     .call(t.addOrUpdate('info_panels.history.changeset_link'));
 ```
 
-### ~~Don't use `t.html(stringId)` anymore!~~
+### Don't use ~~`t.html(stringId)`~~ anymore!
 
 Previously, instead of `t.addOrUpdate`, there existed a version called `t.html` which performed a similar task, but is now deprecated for security issues. Currently, this method is still used in a few places in the code, but will be replaced with `t.addOrUpdate` over time.
 
