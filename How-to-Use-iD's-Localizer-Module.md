@@ -60,7 +60,7 @@ Previously, instead of `t.addOrUpdate`, there existed a version called `t.html` 
 
 #### Using replacement variables
 
-Some strings are templates that expect to get supplied with replacement variables. For example the string `inspector.last_touched` is defined as `Last touched {timeago} by {user}`, where `{timeago}` and `{user}` will be replaced by the respective time and user depending on which feature is selected. These can be supplied in the code as additional parameters after the string id in the `t()` or `t.append()` methods. Often these replacements are just numbers, or simple strings:
+Some strings are templates that expect to get supplied with replacement variables. For example the string `inspector.last_touched` is defined as `Last touched {timeago} by {user}`, where `{timeago}` and `{user}` will be replaced by the respective time and user depending on which feature is selected. These can be supplied in the code as additional parameters after the string id in the `t()`, `t.append()`, or `t.addOrUpdate()` methods. Often these replacements are just numbers, or simple strings:
 
 ```javascript
 t.append('commit.outstanding_errors_message', {
@@ -68,7 +68,7 @@ t.append('commit.outstanding_errors_message', {
 });
 ```
 
-In addition, the `t.append` variant also supports to use a dynamic callback function for such a template replacements. This can be useful when another translated string should be used as one of the to be replaced templates:
+In addition, `t.append` and `t.addOrUpdate` also supports to use a arbitrary dynamic callback functions for such a template replacements. This can be useful when another translated string should be used as one of the to be replaced templates:
 
 ```javascript
 t.append('operations._unavailable', {
@@ -76,7 +76,7 @@ t.append('operations._unavailable', {
 });
 ```
 
-Or when one wants to include extra HTML elements, e.g. to format a URL as a link:
+Or when one wants to include extra HTML elements, e.g. to format a URL as a link. In this fully custom example, the callback function is called with a d3 selection and can append to it as needed, e.g.:
 
 ```javascript
 selection.call(t.append('stringId', {
