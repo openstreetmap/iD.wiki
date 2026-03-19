@@ -1,6 +1,6 @@
 Here are some basic instructions for how to add a new translatable user interface text:
 
-### 1. Create a new translatable string
+## 1. Create a new translatable string
 
 Add an entry for each of your to-be-translated strings to the [`core.yaml`](https://github.com/openstreetmap/iD/blob/develop/data/core.yaml) file. Put it into an appropriate section matching the module you are working on. E.g. a new link label for the history panel would be best put here:
 
@@ -14,7 +14,7 @@ This string can now be referenced in iD via the _stringId_ `info_panels.history.
 
 Optionally, you can now run the command `npm run build:data` to update the file `dist/locales/en.min.json` which is used by iD at runtime. This step is not necessary if you use `npm start` to test out your changes locally.
 
-### 2. Using translatable strings in the user interface
+## 2. Using translatable strings in the user interface
 
 Now you need to tell iD to use your newly created translatable strings. iD's [`localizer` module](https://github.com/openstreetmap/iD/blob/develop/modules/core/localizer.js) offers some functions for that. If it is not included yet, you need to add the following line to import the module:
 
@@ -26,7 +26,7 @@ Note that the number of `../` in this relative path changes depending on where e
 
 Now, how to get the translated strings into the iD frontend depends on where exactly you want to use the text:
 
-#### Use `t(stringId)` for situations where you need the simple localized text
+### Use `t(stringId)` for situations where you need the simple localized text
 
 This method will simply return the translated string in the user's locale, or the English version from above if no translation is available. This is useful in certain situations where a raw text only is needed, for example when used in a `title` tooltip:
 
@@ -39,7 +39,7 @@ selection
 
 For regular text content, the following method is to be preferred:
 
-#### Use `t.addOrUpdate(stringId)` for adding text with locale info
+### Use `t.addOrUpdate(stringId)` for adding text with locale info
 
 The method `t.addOrUpdate` adds text to the user interface as an HTML element with locale information. This [meta information](https://developer.mozilla.org/en-US/docs/Web/HTML/Global_attributes/lang) is important for accessibility reasons, as it is used by assistive technologies such as screen readers.
 
@@ -52,11 +52,11 @@ selection
     .call(t.addOrUpdate('info_panels.history.changeset_link'));
 ```
 
-#### ~~Don't use `t.html(stringId)` anymore!~~
+### ~~Don't use `t.html(stringId)` anymore!~~
 
 Previously, instead of `t.addOrUpdate`, there existed a version called `t.html` which performed a similar task, but is now deprecated for security issues. Currently, this method is still used in a few places in the code, but will be replaced with `t.addOrUpdate` over time.
 
-#### Using replacement variables
+### Using replacement variables
 
 Some strings are templates that expect to get supplied with replacement variables. For example the string `inspector.last_touched` is defined as `Last touched {timeago} by {user}`, where `{timeago}` and `{user}` will be replaced by the respective time and user depending on which feature is selected. These can be supplied in the code as additional parameters after the string id in the `t()`, `t.append()`, or `t.addOrUpdate()` methods. Often these replacements are just numbers, or simple strings:
 
