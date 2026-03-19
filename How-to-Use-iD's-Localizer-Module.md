@@ -1,5 +1,3 @@
-## Basic Usage
-
 Here are some basic instructions for how to add a new translatable user interface text:
 
 ### 1. Create a new translatable string
