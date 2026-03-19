@@ -57,3 +57,32 @@ selection
 #### ~~Don't use `t.html(stringId)` anymore!~~
 
 Previously, instead of `t.addOrUpdate`, there existed a version called `t.html` which performed a similar task, but is now deprecated for security issues. Currently, this method is still used in a few places in the code, but will be replaced with `t.addOrUpdate` over time.
+
+#### Using replacement variables
+
+Some strings are templates that expect to get supplied with replacement variables. For example the string `inspector.last_touched` is defined as `Last touched {timeago} by {user}`, where `{timeago}` and `{user}` will be replaced by the respective time and user depending on which feature is selected. These can be supplied in the code as additional parameters after the string id in the `t()` or `t.append()` methods. Often these replacements are just numbers, or simple strings:
+
+```javascript
+t.append('commit.outstanding_errors_message', {
+    count: numberOfOutstandingErrors
+});
+```
+
+In addition, the `t.append` variant also supports to use a dynamic callback function for such a template replacements. This can be useful when another translated string should be used as one of the to be replaced templates:
+
+```javascript
+t.append('operations._unavailable', {
+    operation: t.append(`operations.${_operation.id}.title`))
+});
+```
+
+Or when one wants to include extra HTML elements, e.g. to format a URL as a link:
+
+```javascript
+selection.call(t.append('stringId', {
+    key1: 'replacementString',
+    key2: sel => sel.append('a')
+        .attr('href', 'https://example.com')
+        .text(…);
+})
+```
