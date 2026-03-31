@@ -53,13 +53,11 @@ The repository is reasonably large, and it's unlikely that you need the full his
 git clone https://github.com/openstreetmap/iD.git
 ```
 
-To clone only the most recent version, instead use a 'shallow clone':
+To clone only the most recent version, instead use a 'treeless clone':
 
 ```
-git clone --depth=1 https://github.com/openstreetmap/iD.git
+git clone --filter=tree:0 https://github.com/openstreetmap/iD.git
 ```
-
-If you want to add in the full history later on, perhaps to run `git blame` or `git log`, run `git fetch --depth=1000000`
 
 ### Building iD
 
