@@ -1,1 +1,0 @@
-https://github.com/openstreetmap/iD.wiki.git
