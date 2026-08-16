@@ -14,15 +14,15 @@
 
 **git clone --depth=1 https://github.com/openstreetmap/iD.git**
 
-如果稍後想添加完整的歷史記錄，以便運行 git blame 或 git log，可以運行：
+如果稍後想添加完整的歷史記錄，以便運行 `git blame` 或 `git log`，可以運行：
 
 **git fetch --depth=1000000**
 
 ### 構建 iD
 1. 進入新克隆的項目文件夾
-2. 運行 npm install
-3. 運行 npm run all
-4. 運行 npm start
+2. 運行 `npm install`
+3. 運行 `npm run all`
+4. 運行 `npm start`
 5. 在網頁瀏覽器中打開 http://127.0.0.1:8080/
 
-最後更新：24 年 6 月 5 日
+最後更新：26 年 8 月 16 日
